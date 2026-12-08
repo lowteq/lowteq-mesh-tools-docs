@@ -1,5 +1,7 @@
 ---
 layout: default
+lang: ja
+section: transfer
 title: "Lowteq Breasts ShapeKey Transfer使い方"
 ---
 

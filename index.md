@@ -1,6 +1,8 @@
 ---
 layout: default
+lang: ja
+section: home
 title: Lowteq Mesh Tools ドキュメント
 ---
 
-[Lowteq Breasts ShapeKey Transfer の使い方]({{ '/transfer/' | relative_url }})
+Blenderアドオンのインストールと操作手順を掲載しています。

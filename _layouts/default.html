@@ -1,19 +1,45 @@
+{% assign current_lang = page.lang | default: site.lang -%}
+{% assign locale = site.data.locales[current_lang] -%}
+{% assign home_path = locale.prefix | append: '/' -%}
+{% assign transfer_path = locale.prefix | append: '/transfer/' -%}
+{% assign distortion_path = locale.prefix | append: '/distortion-fix/' -%}
+{% if page.section == 'home' -%}
+  {% assign section_path = '/' -%}
+{% else -%}
+  {% assign section_path = page.section | prepend: '/' | append: '/' -%}
+{% endif -%}
 <!doctype html>
-<html lang="{{ site.lang }}">
+<html lang="{{ current_lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="{{ site.description | escape }}">
-  <title>{{ page.title | escape }}{% if page.url != '/' %} | {{ site.title | escape }}{% endif %}</title>
+  <meta name="description" content="{{ locale.description | escape }}">
+  <title>{{ page.title | escape }}{% unless page.section == 'home' %} | {{ site.title | escape }}{% endunless %}</title>
   <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
 </head>
 <body>
   <header class="site-header">
-    <a class="site-name" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+    <div class="site-header-inner">
+      <a class="site-name" href="{{ home_path | relative_url }}">{{ site.title | escape }}</a>
+      <nav class="language-nav" aria-label="{{ locale.languages_label | escape }}">
+        {% for entry in site.data.locales -%}
+          {% assign language_code = entry[0] -%}
+          {% assign language = entry[1] -%}
+          {% assign localized_path = language.prefix | append: section_path -%}
+          <a href="{{ localized_path | relative_url }}" lang="{{ language_code }}" hreflang="{{ language_code }}"{% if language_code == current_lang %} aria-current="page"{% endif %}>{{ language.name | escape }}</a>
+        {% endfor -%}
+      </nav>
+    </div>
   </header>
-  <main>
-    <h1>{{ page.title | escape }}</h1>
-    {{ content }}
-  </main>
+  <div class="page-layout">
+    <nav class="guide-nav" aria-label="{{ locale.menu_label | escape }}">
+      <a href="{{ transfer_path | relative_url }}"{% if page.section == 'transfer' %} aria-current="page"{% endif %}>Breasts ShapeKey Transfer</a>
+      <a href="{{ distortion_path | relative_url }}"{% if page.section == 'distortion-fix' %} aria-current="page"{% endif %}>Distortion Fix</a>
+    </nav>
+    <main>
+      <h1>{{ page.title | escape }}</h1>
+      {{ content }}
+    </main>
+  </div>
 </body>
 </html>
