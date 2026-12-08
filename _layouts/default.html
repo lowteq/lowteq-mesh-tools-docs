@@ -20,7 +20,10 @@
 <body>
   <header class="site-header">
     <div class="site-header-inner">
-      <a class="site-name" href="{{ home_path | relative_url }}">{{ site.title | escape }}</a>
+      <a class="site-name" href="{{ home_path | relative_url }}">
+        <img class="site-icon" src="{{ '/assets/site-icon.png' | relative_url }}" alt="" width="40" height="40">
+        {{ site.title | escape }}
+      </a>
       <nav class="language-nav" aria-label="{{ locale.languages_label | escape }}">
         {% for entry in site.data.locales -%}
           {% assign language_code = entry[0] -%}

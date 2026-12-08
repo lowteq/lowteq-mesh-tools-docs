@@ -62,9 +62,16 @@ a {
 }
 
 .site-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
   color: var(--text);
   font-weight: 680;
   text-decoration: none;
+}
+
+.site-icon {
+  flex: none;
 }
 
 .language-nav {
