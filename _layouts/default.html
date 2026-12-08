@@ -20,10 +20,7 @@
 <body>
   <header class="site-header">
     <div class="site-header-inner">
-      <a class="site-name" href="{{ home_path | relative_url }}">
-        <img class="site-icon" src="{{ '/assets/site-icon.png' | relative_url }}" alt="" width="40" height="40">
-        {{ site.title | escape }}
-      </a>
+      <a class="site-name" href="{{ home_path | relative_url }}">{{ site.title | escape }}</a>
       <nav class="language-nav" aria-label="{{ locale.languages_label | escape }}">
         {% for entry in site.data.locales -%}
           {% assign language_code = entry[0] -%}
@@ -36,11 +33,16 @@
   </header>
   <div class="page-layout">
     <nav class="guide-nav" aria-label="{{ locale.menu_label | escape }}">
-      <a href="{{ transfer_path | relative_url }}"{% if page.section == 'transfer' %} aria-current="page"{% endif %}>Breasts ShapeKey Transfer</a>
-      <a href="{{ distortion_path | relative_url }}"{% if page.section == 'distortion-fix' %} aria-current="page"{% endif %}>Distortion Fix</a>
+      <a href="{{ transfer_path | relative_url }}"{% if page.section == 'transfer' %} aria-current="page"{% endif %}>Lowteq Breasts ShapeKey Transfer</a>
+      <a href="{{ distortion_path | relative_url }}"{% if page.section == 'distortion-fix' %} aria-current="page"{% endif %}>ShapeKey Distortion Fix</a>
     </nav>
     <main>
-      <h1>{{ page.title | escape }}</h1>
+      <h1{% if page.section == 'transfer' %} class="guide-title-with-icon"{% endif %}>
+        {% if page.section == 'transfer' -%}
+          <img class="guide-icon" src="{{ '/assets/site-icon.png' | relative_url }}" alt="" width="40" height="40">
+        {% endif -%}
+        <span>{{ page.title | escape }}</span>
+      </h1>
       {% if page.section == 'transfer' -%}
         <iframe class="guide-video"
           src="https://www.youtube-nocookie.com/embed/axr44Tw8m3s?playsinline=1"

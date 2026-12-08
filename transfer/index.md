@@ -2,7 +2,7 @@
 layout: default
 lang: ja
 section: transfer
-title: "Lowteq Breasts ShapeKey Transfer使い方"
+title: "Lowteq Breasts ShapeKey Transferの使い方"
 ---
 
 ## インストール

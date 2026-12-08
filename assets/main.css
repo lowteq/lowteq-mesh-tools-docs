@@ -62,16 +62,9 @@ a {
 }
 
 .site-name {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.625rem;
   color: var(--text);
   font-weight: 680;
   text-decoration: none;
-}
-
-.site-icon {
-  flex: none;
 }
 
 .language-nav {
@@ -110,7 +103,7 @@ a[aria-current="page"] {
 
 .page-layout {
   display: grid;
-  grid-template-columns: 15rem minmax(0, 1fr);
+  grid-template-columns: 17rem minmax(0, 1fr);
   gap: 2rem;
   padding-block: 2rem 4rem;
 }
@@ -156,6 +149,16 @@ h1 {
   font-size: clamp(1.75rem, 5vw, 2.75rem);
 }
 
+.guide-title-with-icon {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.625rem;
+}
+
+.guide-icon {
+  flex: none;
+}
+
 h2 {
   margin-top: 2.25rem;
 }
@@ -170,7 +173,7 @@ h2 {
   border-radius: 0.5rem;
 }
 
-main img {
+main img:not(.guide-icon) {
   display: block;
   box-sizing: border-box;
   max-width: 100%;
