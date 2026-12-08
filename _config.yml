@@ -1,0 +1,8 @@
+title: Lowteq Mesh Tools
+description: Lowteq Mesh Toolsのドキュメント
+lang: ja
+markdown: kramdown
+kramdown:
+  hard_wrap: true
+exclude:
+  - README.md

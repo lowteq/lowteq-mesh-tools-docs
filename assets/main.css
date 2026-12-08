@@ -1,0 +1,70 @@
+:root {
+  color-scheme: light dark;
+  --background: #f8fafc;
+  --text: #192334;
+  --border: #d9e1ec;
+  --link: #154ca5;
+  font-family: system-ui, "Hiragino Sans", "Yu Gothic", sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #111827;
+    --text: #e8eef7;
+    --border: #37445a;
+    --link: #a8c9ff;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+a {
+  color: var(--link);
+  text-underline-offset: 0.2em;
+}
+
+.site-header {
+  border-bottom: 1px solid var(--border);
+  padding: 0.75rem max(1.25rem, calc((100% - 58rem) / 2));
+}
+
+.site-name {
+  color: var(--text);
+  font-weight: 680;
+  text-decoration: none;
+}
+
+main {
+  max-width: 58rem;
+  margin: auto;
+  padding: 2rem 1.25rem 4rem;
+}
+
+h1,
+h2 {
+  line-height: 1.35;
+}
+
+h1 {
+  margin: 0 0 2rem;
+  font-size: clamp(1.75rem, 5vw, 2.75rem);
+}
+
+h2 {
+  margin-top: 2.25rem;
+}
+
+main img {
+  display: block;
+  box-sizing: border-box;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+}
