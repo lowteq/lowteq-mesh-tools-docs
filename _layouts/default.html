@@ -41,6 +41,15 @@
     </nav>
     <main>
       <h1>{{ page.title | escape }}</h1>
+      {% if page.section == 'transfer' -%}
+        <iframe class="guide-video"
+          src="https://www.youtube-nocookie.com/embed/axr44Tw8m3s?playsinline=1"
+          title="{{ locale.transfer_video_title | escape }}"
+          width="560" height="315"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allow="encrypted-media; picture-in-picture"
+          allowfullscreen></iframe>
+      {% endif -%}
       {{ content }}
     </main>
   </div>

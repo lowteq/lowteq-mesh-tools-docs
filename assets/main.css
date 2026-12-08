@@ -160,6 +160,16 @@ h2 {
   margin-top: 2.25rem;
 }
 
+.guide-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 200px;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 0.5rem;
+}
+
 main img {
   display: block;
   box-sizing: border-box;
