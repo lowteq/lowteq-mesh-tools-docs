@@ -7,7 +7,7 @@ title: "Lowteq Breasts ShapeKey Transfer Guide"
 
 ## Installation
 
-Drag and drop the ZIP file into Blender to install the add-on.
+Drag and drop the downloaded ZIP file into Blender to install the add-on.
 
 ## What does it do?
 

@@ -7,7 +7,7 @@ title: "Lowteq Breasts ShapeKey Transfer 使用指南"
 
 ## 安装
 
-将 ZIP 文件拖入 Blender 窗口进行安装。
+将下载的 ZIP 文件拖入 Blender 窗口进行安装。
 
 ## 可以做什么？
 

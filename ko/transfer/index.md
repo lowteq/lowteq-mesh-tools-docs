@@ -7,7 +7,7 @@ title: "Lowteq Breasts ShapeKey Transfer 사용법"
 
 ## 설치
 
-ZIP 파일을 Blender에 끌어다 놓아 애드온을 설치합니다.
+다운로드한 ZIP 파일을 Blender에 끌어다 놓아 애드온을 설치합니다.
 
 ## 어떤 기능인가요?
 

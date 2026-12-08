@@ -7,7 +7,7 @@ title: "Lowteq Breasts ShapeKey Transferの使い方"
 
 ## インストール
 
-ZipをBlenderにD\&Dでインストール
+ダウンロードしたzipファイルをBlenderにD&Dでインストール
 
 ## 何ができる？
 
