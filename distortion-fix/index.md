@@ -13,6 +13,8 @@ title: ShapeKey Distortion Fix
   allow="encrypted-media; picture-in-picture"
   allowfullscreen></iframe>
 
+[BOOTHの商品ページ](https://lowteq.booth.pm/items/9328455)
+
 ## インストール
 
 ShapeKey Distortion Fixは **Lowteq Breasts ShapeKey Transfer** に同梱されています。ダウンロードしたZIPファイルをBlenderにD&Dでインストールします。

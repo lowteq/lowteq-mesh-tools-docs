@@ -5,6 +5,8 @@ section: transfer
 title: "Lowteq Breasts ShapeKey Transferの使い方"
 ---
 
+[BOOTHの商品ページ](https://lowteq.booth.pm/items/9328455)
+
 ## インストール
 
 ダウンロードしたzipファイルをBlenderにD&Dでインストール
