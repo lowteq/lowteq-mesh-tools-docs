@@ -189,3 +189,19 @@ main img:not(.guide-icon) {
   border: 1px solid var(--border);
   border-radius: 0.5rem;
 }
+
+.guide-comparison {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-block: 1rem 2rem;
+}
+
+.guide-comparison figure {
+  margin: 0;
+}
+
+.guide-comparison figcaption {
+  margin-block-end: 0.375rem;
+  font-weight: 650;
+}
