@@ -5,6 +5,8 @@ section: transfer
 title: "Lowteq Breasts ShapeKey Transfer 사용법"
 ---
 
+[BOOTH 상품 페이지](https://lowteq.booth.pm/items/9328455)
+
 ## 설치
 
 다운로드한 ZIP 파일을 Blender에 끌어다 놓아 애드온을 설치합니다.

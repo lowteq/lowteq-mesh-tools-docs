@@ -5,6 +5,8 @@ section: transfer
 title: "Lowteq Breasts ShapeKey Transfer 使用指南"
 ---
 
+[BOOTH 商品页面](https://lowteq.booth.pm/items/9328455)
+
 ## 安装
 
 将下载的 ZIP 文件拖入 Blender 窗口进行安装。
